@@ -1,6 +1,6 @@
 package com.serilum.replantingcrops.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.replantingcrops.util.Reference;
 
 import java.util.Arrays;

@@ -1,6 +1,6 @@
 package com.serilum.replantingcrops.neoforge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.replantingcrops.events.CropEvent;
 import net.minecraft.world.level.Level;
 import net.neoforged.bus.api.SubscribeEvent;

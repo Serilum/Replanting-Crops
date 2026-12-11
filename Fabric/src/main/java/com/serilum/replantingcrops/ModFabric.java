@@ -1,7 +1,7 @@
 package com.serilum.replantingcrops;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.replantingcrops.events.CropEvent;
 import com.serilum.replantingcrops.util.Reference;
 import net.fabricmc.api.ModInitializer;

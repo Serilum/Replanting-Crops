@@ -1,7 +1,7 @@
 package com.serilum.replantingcrops.events;
 
-import com.natamus.collective.functions.ItemFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.ItemFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.replantingcrops.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
