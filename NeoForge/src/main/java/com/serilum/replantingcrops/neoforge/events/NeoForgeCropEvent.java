@@ -4,7 +4,6 @@ import com.natamus.collective.functions.WorldFunctions;
 import com.serilum.replantingcrops.events.CropEvent;
 import net.minecraft.world.level.Level;
 import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import net.neoforged.neoforge.event.level.block.BreakBlockEvent;
 
 public class NeoForgeCropEvent {
@@ -16,12 +15,5 @@ public class NeoForgeCropEvent {
 		}
 
 		CropEvent.onHarvest(level, e.getPlayer(), e.getPos(), e.getState(), null);
-	}
-	
-	@SubscribeEvent
-	public static void onCropEntity(EntityJoinLevelEvent e) {
-		if (!CropEvent.onCropEntity(e.getLevel(), e.getEntity())) {
-			e.setCanceled(true);
-		}
 	}
 }
