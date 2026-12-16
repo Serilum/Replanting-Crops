@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="replantingcrops"
-version="5.7"
+version="6.0"
 displayName="Replanting Crops"
 displayURL="https://serilum.com/mod/replanting-crops"
 authors="Serilum"
@@ -14,7 +14,7 @@ description='''Automatically replants/replaces/reseeds crops harvested with seed
 '''
 credits='''Thank you very much to my Membership sponsors for supporting the development of this mod:  
 
-Andrean Olgo, AnyankaT, aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
+aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
 
 If you would like to contribute too, check out https://serilum.com/donate Appreciate it! <3   
 '''
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.replantingcrops]]
     modId="collective"
     type="required"
-    versionRange="[8.40,)"
+    versionRange="[9.1,)"
     ordering="NONE"
     side="BOTH"
 
