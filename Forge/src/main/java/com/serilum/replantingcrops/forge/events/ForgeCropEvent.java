@@ -3,7 +3,6 @@ package com.serilum.replantingcrops.forge.events;
 import com.natamus.collective.functions.WorldFunctions;
 import com.serilum.replantingcrops.events.CropEvent;
 import net.minecraft.world.level.Level;
-import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
@@ -16,12 +15,5 @@ public class ForgeCropEvent {
 		}
 
 		CropEvent.onHarvest(level, e.getPlayer(), e.getPos(), e.getState(), null);
-	}
-	
-	@SubscribeEvent
-	public static void onCropEntity(EntityJoinLevelEvent e) {
-		if (!CropEvent.onCropEntity(e.getLevel(), e.getEntity())) {
-			e.setCanceled(true);
-		}
 	}
 }
