@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="replantingcrops"
-version="5.7"
+version="6.0"
 displayName="Replanting Crops"
 displayURL="https://serilum.com/mod/replanting-crops"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.replantingcrops]]
     modId="collective"
     mandatory=true
-    versionRange="[8.92,)"
+    versionRange="[9.1,)"
     ordering="NONE"
     side="BOTH"
 

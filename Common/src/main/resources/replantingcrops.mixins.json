@@ -4,6 +4,7 @@
   "package": "com.serilum.replantingcrops.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "BlockMixin"
   ],
   "client": [
   ],

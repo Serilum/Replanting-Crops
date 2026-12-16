@@ -5,10 +5,7 @@ import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.replantingcrops.events.CropEvent;
 import com.serilum.replantingcrops.util.Reference;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
-import net.minecraft.server.level.ServerLevel;
-import net.minecraft.world.entity.Entity;
 
 public class ModFabric implements ModInitializer {
 	
@@ -29,10 +26,6 @@ public class ModFabric implements ModInitializer {
 	private void loadEvents() {
 		PlayerBlockBreakEvents.BEFORE.register((world, player, pos, state, entity) -> {
 			return CropEvent.onHarvest(world, player, pos, state, entity);
-		});
-
-		ServerEntityEvents.ENTITY_LOAD.register((Entity entity, ServerLevel world) -> {
-			CropEvent.onCropEntity(world, entity);
 		});
 	}
 
